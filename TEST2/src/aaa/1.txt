@@ -1,0 +1,8 @@
+package aaa;
+
+public class helloworld4 {
+
+ public static void main(String[] args) {
+      System.out.printf("uf power,\n") ;
+}
+}
